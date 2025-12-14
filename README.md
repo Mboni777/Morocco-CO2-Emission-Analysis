@@ -7,7 +7,7 @@ modelling, and correlation analysis.
 
 ## Contents
 
-- `Comprehensive Statistical Study of Morocco’s CO₂ Emissions (1977–2022).ipynb`  
+- `Comprehensive_Statistical Study of Morocco’s CO₂ Emissions (1977–2022).ipynb`  
   The full Jupyter Notebook containing all code, figures, tables, and explanations.
 
 - `figures/`  
@@ -63,12 +63,12 @@ To run the notebook, install the following Python libraries:
 
 ## How to Run
 
-1. Open the Jupyter Notebook (`Comprehensive Statistical Study of Morocco’s CO₂ Emissions (1977–2022).ipynb`).
+1. Open the Jupyter Notebook (`Comprehensive_Statistical Study of Morocco’s CO₂ Emissions (1977–2022).ipynb`).
 2. Run all cells in order.
 3. All figures and tables will be saved automatically into the `figures/` and `tables/` folders.
 
 ## Author
 
-This analysis was completed as part of an academic project on statistical modelling, Climate change and
+This analysis was completed as part of an academic project on statistical modelling, Climate change, and
 environmental data analysis.
 
